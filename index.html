@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Camp Check-In Redirect</title>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+    if(id) {
+      window.location.href = "https://script.google.com/macros/s/AKfycbwHxUi_vSYw8o_-O7-RPexyJ8p0kN8g4RfAXPbS4HK0mBZG4F6OJr11jFsPqXD6qjPPTA/exec?id=" + id;
+    }
+  </script>
+</head>
+<body>
+Redirecting...
+</body>
+</html>
